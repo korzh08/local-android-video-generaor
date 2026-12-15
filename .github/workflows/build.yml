@@ -18,7 +18,7 @@ jobs:
 
       - name: Export ONNX model
         run: |
-          pip install --no-cache-dir torch onnx
+          pip install --no-cache-dir torch onnx onnxscript
           mkdir -p app/src/main/assets
           python export_model.py
           mv tiny_video_unet.onnx app/src/main/assets/tiny_video_unet.onnx
