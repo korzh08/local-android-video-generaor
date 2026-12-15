@@ -18,8 +18,7 @@ jobs:
 
       - name: Export ONNX model
         run: |
-          pip install --no-cache-dir torch onnx --index-url https://pytorch.org
-          pip install --no-cache-dir onnx
+          pip install --no-cache-dir torch onnx
           mkdir -p app/src/main/assets
           python export_model.py
           mv tiny_video_unet.onnx app/src/main/assets/tiny_video_unet.onnx
@@ -43,4 +42,3 @@ jobs:
         with:
           name: local-video-debug-apk
           path: app/build/outputs/apk/debug/app-debug.apk
-          
